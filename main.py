@@ -21,6 +21,7 @@ competitions first: winners commit to a number and show the work;
 vague sentiment loses. Well inside the 800-character gate.
 Revision note: length checked against the 800-character gate and
 output re-verified byte-identical to entry.txt before submission.
+Re-verified in submission pass.
 """
 from pathlib import Path
 
